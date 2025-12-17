@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aswin Betta Farm</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+            url('https://images.unsplash.com/photo-1623789833444-67f57a4c2a45?auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin: 15px 0;
+        }
+
+        header span {
+            font-weight: 600;
+            color: #00e5ff;
+        }
+
+        nav {
+            background-color: #0d1b2a;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #00e5ff;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .about {
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 2.3rem;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .products {
+            background-color: #eaf2f8;
+        }
+
+        .products h2 {
+            text-align: center;
+            font-size: 2.3rem;
+            margin-bottom: 50px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .product-card h3 {
+            padding: 15px;
+            font-size: 1.2rem;
+        }
+
+        .product-card p {
+            padding: 0 15px 20px;
+            font-size: 0.95rem;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 2.3rem;
+            margin-bottom: 20px;
+        }
+
+        .contact p {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            background-color: #0d1b2a;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Aswin Betta Farm</h1>
+        <p>Budidaya & Penjualan <span>Ikan Cupang Berkualitas Premium</span></p>
+        <p>Pemilik: Aswin Danendra Setyawan</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#produk">Produk</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <section id="tentang" class="about">
+        <h2>Tentang Kami</h2>
+        <p>
+            Aswin Betta Farm adalah perusahaan yang bergerak di bidang budidaya dan penjualan ikan cupang hias
+            dengan kualitas unggulan. Kami mengutamakan kesehatan ikan, warna yang tajam, serta genetik terbaik
+            untuk kepuasan pelanggan di seluruh Indonesia.
+        </p>
+    </section>
+
+    <section id="produk" class="products">
+        <h2>Produk Unggulan</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="cupang3.webp">
+                <h3>Cupang Halfmoon</h3>
+                <p>Sirip lebar sempurna dengan warna eksklusif dan elegan.</p>
+            </div>
+            <div class="product-card">
+                <img src="cupang2.jpg">
+                <h3>Cupang Plakat</h3>
+                <p>Agresif, kuat, dan memiliki warna yang sangat tajam.</p>
+            </div>
+            <div class="product-card">
+                <img src="https://ibb.co.com/BKZRNM7Q">
+                <h3>Cupang Crowntail</h3>
+                <p>Keindahan sirip menjari dengan karakter unik.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="contact">
+        <h2>Kontak Kami</h2>
+        <p>📍 Indonesia</p>
+        <p>📞 WhatsApp: 08xxxxxxxxxx</p>
+        <p>📧 Email: aswinbettafarm@gmail.com</p>
+    </section>
+
+    <footer>
+        © 2025 Aswin Betta Farm | Pemilik: Aswin Danendra Setyawan
+    </footer>
+
+</body>
+</html>
