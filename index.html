@@ -1,223 +1,230 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aswin Betta Farm</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Poppins', sans-serif;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aswin Betta Farm</title>
 
-        body {
-            background-color: #f5f7fa;
-            color: #333;
-        }
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
-        header {
-            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
-            url('https://images.unsplash.com/photo-1623789833444-67f57a4c2a45?auto=format&fit=crop&w=1600&q=80');
-            background-size: cover;
-            background-position: center;
-            height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            color: #fff;
-        }
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0f172a;color:#e5e7eb}
 
-        header h1 {
-            font-size: 3rem;
-            font-weight: 700;
-        }
+/* HERO */
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
+url('https://images.unsplash.com/photo-1615486364687-90b299c4c45a?auto=format&fit=crop&w=1800&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
 
-        header p {
-            font-size: 1.2rem;
-            margin: 15px 0;
-        }
+.hero-box{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(12px);
+padding:55px 45px;
+border-radius:22px;
+max-width:720px;
+box-shadow:0 25px 50px rgba(0,0,0,.6);
+}
 
-        header span {
-            font-weight: 600;
-            color: #00e5ff;
-        }
+.hero-box h1{font-size:3rem;font-weight:700}
+.hero-box span{color:#38bdf8}
+.hero-box p{margin-top:15px;color:#d1d5db}
 
-        nav {
-            background-color: #0d1b2a;
-            padding: 15px;
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
+.btn-wa{
+display:inline-block;
+margin-top:30px;
+padding:15px 34px;
+background:linear-gradient(135deg,#22c55e,#16a34a);
+color:#fff;
+text-decoration:none;
+font-weight:600;
+border-radius:50px;
+}
 
-        nav ul {
-            display: flex;
-            justify-content: center;
-            list-style: none;
-        }
+/* NAV */
+nav{
+background:#020617;
+position:sticky;
+top:0;
+z-index:99;
+}
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+padding:15px 0;
+}
+nav ul li{margin:0 25px}
+nav ul li a{
+color:#e5e7eb;
+text-decoration:none;
+}
+nav ul li a:hover{color:#38bdf8}
 
-        nav ul li {
-            margin: 0 20px;
-        }
+/* SECTION */
+section{padding:90px 10%}
 
-        nav ul li a {
-            text-decoration: none;
-            color: #fff;
-            font-weight: 500;
-            transition: 0.3s;
-        }
+/* ABOUT */
+.about{text-align:center}
+.about h2{color:#38bdf8;font-size:2.4rem;margin-bottom:20px}
+.about p{max-width:900px;margin:auto;line-height:1.9;color:#cbd5f5}
 
-        nav ul li a:hover {
-            color: #00e5ff;
-        }
+/* PRODUCTS */
+.products{background:#020617}
+.products h2{text-align:center;color:#38bdf8;font-size:2.4rem;margin-bottom:50px}
 
-        section {
-            padding: 80px 10%;
-        }
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:35px;
+}
 
-        .about {
-            text-align: center;
-        }
+.product-card{
+background:#020617;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 15px 40px rgba(0,0,0,.6);
+transition:.3s;
+}
+.product-card:hover{transform:translateY(-10px)}
 
-        .about h2 {
-            font-size: 2.3rem;
-            margin-bottom: 20px;
-        }
+.product-card img{
+width:100%;
+height:240px;
+object-fit:cover;
+}
+.product-card h3{padding:20px 20px 10px}
+.product-card p{padding:0 20px 25px;color:#cbd5f5}
 
-        .about p {
-            max-width: 800px;
-            margin: auto;
-            line-height: 1.8;
-        }
+/* LOCATION */
+.location{text-align:center}
+.location h2{color:#38bdf8;font-size:2.4rem;margin-bottom:15px}
+.location p{margin-bottom:25px;color:#cbd5f5}
 
-        .products {
-            background-color: #eaf2f8;
-        }
+.map{
+width:100%;
+height:350px;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 15px 40px rgba(0,0,0,.6);
+margin-bottom:30px;
+}
+.map iframe{width:100%;height:100%;border:0}
 
-        .products h2 {
-            text-align: center;
-            font-size: 2.3rem;
-            margin-bottom: 50px;
-        }
+.btn-maps{
+display:inline-block;
+padding:14px 32px;
+background:linear-gradient(135deg,#38bdf8,#0ea5e9);
+color:#020617;
+font-weight:600;
+border-radius:50px;
+text-decoration:none;
+}
 
-        .product-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-        }
+/* FOOTER */
+footer{
+background:#020617;
+text-align:center;
+padding:25px;
+color:#94a3b8;
+}
 
-        .product-card {
-            background: #fff;
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-            transition: transform 0.3s;
-        }
-
-        .product-card:hover {
-            transform: translateY(-8px);
-        }
-
-        .product-card img {
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-        }
-
-        .product-card h3 {
-            padding: 15px;
-            font-size: 1.2rem;
-        }
-
-        .product-card p {
-            padding: 0 15px 20px;
-            font-size: 0.95rem;
-        }
-
-        .contact {
-            text-align: center;
-        }
-
-        .contact h2 {
-            font-size: 2.3rem;
-            margin-bottom: 20px;
-        }
-
-        .contact p {
-            margin-bottom: 10px;
-            font-size: 1.1rem;
-        }
-
-        footer {
-            background-color: #0d1b2a;
-            color: #fff;
-            text-align: center;
-            padding: 20px;
-            font-size: 0.9rem;
-        }
-    </style>
+/* FLOATING WA */
+.wa-float{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#22c55e;
+color:#fff;
+padding:15px 22px;
+border-radius:50px;
+font-weight:600;
+text-decoration:none;
+box-shadow:0 12px 35px rgba(34,197,94,.6);
+}
+</style>
 </head>
+
 <body>
 
-    <header>
-        <h1>Aswin Betta Farm</h1>
-        <p>Budidaya & Penjualan <span>Ikan Cupang Berkualitas Premium</span></p>
-        <p>Pemilik: Aswin Danendra Setyawan</p>
-    </header>
+<header>
+<div class="hero-box">
+<h1>Aswin <span>Betta Farm</span></h1>
+<p>Budidaya & Penjualan Ikan Cupang Berkualitas Premium</p>
+<p>Pemilik: Aswin Danendra Setyawan</p>
+<a class="btn-wa" href="https://wa.me/6285837019002" target="_blank">Hubungi via WhatsApp</a>
+</div>
+</header>
 
-    <nav>
-        <ul>
-            <li><a href="#tentang">Tentang Kami</a></li>
-            <li><a href="#produk">Produk</a></li>
-            <li><a href="#kontak">Kontak</a></li>
-        </ul>
-    </nav>
+<nav>
+<ul>
+<li><a href="#tentang">Tentang</a></li>
+<li><a href="#produk">Produk</a></li>
+<li><a href="#lokasi">Lokasi</a></li>
+</ul>
+</nav>
 
-    <section id="tentang" class="about">
-        <h2>Tentang Kami</h2>
-        <p>
-            Aswin Betta Farm adalah perusahaan yang bergerak di bidang budidaya dan penjualan ikan cupang hias
-            dengan kualitas unggulan. Kami mengutamakan kesehatan ikan, warna yang tajam, serta genetik terbaik
-            untuk kepuasan pelanggan di seluruh Indonesia.
-        </p>
-    </section>
+<section id="tentang" class="about">
+<h2>Tentang Kami</h2>
+<p>
+Aswin Betta Farm adalah usaha budidaya ikan cupang premium yang berlokasi di Yogyakarta,
+mengutamakan kualitas, estetika, dan genetik unggulan.
+</p>
+</section>
 
-    <section id="produk" class="products">
-        <h2>Produk Unggulan</h2>
-        <div class="product-grid">
-            <div class="product-card">
-                <img src="cupang3.webp">
-                <h3>Cupang Halfmoon</h3>
-                <p>Sirip lebar sempurna dengan warna eksklusif dan elegan.</p>
-            </div>
-            <div class="product-card">
-                <img src="cupang2.jpg">
-                <h3>Cupang Plakat</h3>
-                <p>Agresif, kuat, dan memiliki warna yang sangat tajam.</p>
-            </div>
-            <div class="product-card">
-                <img src="https://ibb.co.com/BKZRNM7Q">
-                <h3>Cupang Crowntail</h3>
-                <p>Keindahan sirip menjari dengan karakter unik.</p>
-            </div>
-        </div>
-    </section>
+<section id="produk" class="products">
+<h2>Koleksi Ikan Cupang</h2>
 
-    <section id="kontak" class="contact">
-        <h2>Kontak Kami</h2>
-        <p>📍 Indonesia</p>
-        <p>📞 WhatsApp: 08xxxxxxxxxx</p>
-        <p>📧 Email: aswinbettafarm@gmail.com</p>
-    </section>
+<div class="product-grid">
+<div class="product-card">
+<img src="cupang3.webp">
+<h3>Cupang Halfmoon</h3>
+<p>Bukaan ekor sempurna dan warna elegan.</p>
+</div>
 
-    <footer>
-        © 2025 Aswin Betta Farm | Pemilik: Aswin Danendra Setyawan
-    </footer>
+<div class="product-card">
+<img src="cupang2.jpg">
+<h3>Cupang Plakat</h3>
+<p>Postur kokoh dan warna tajam.</p>
+</div>
+
+<div class="product-card">
+<img src="cupang1.jpg">
+<h3>Cupang Crowntail</h3>
+<p>Sirip menjari unik dan eksotis.</p>
+</div>
+</div>
+</section>
+
+<section id="lokasi" class="location">
+<h2>Lokasi Kami</h2>
+<p>📍 Saman, Kecamatan Sewon, Kabupaten Bantul, Yogyakarta</p>
+
+<div class="map">
+<iframe src="https://www.google.com/maps?q=Saman%20Sewon%20Bantul%20Yogyakarta&output=embed" loading="lazy"></iframe>
+</div>
+
+<a class="btn-maps"
+href="https://www.google.com/maps/dir/?api=1&destination=Saman+Sewon+Bantul+Yogyakarta"
+target="_blank">
+Arahkan ke Google Maps
+</a>
+</section>
+
+<footer>
+© 2025 Aswin Betta Farm | Aswin Danendra Setyawan
+</footer>
+
+<a class="wa-float" href="https://wa.me/6285837019002" target="_blank">WhatsApp</a>
 
 </body>
 </html>
